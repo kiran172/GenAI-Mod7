@@ -1,0 +1,25 @@
+{
+  "written": "2026-12-20, before any search was run. Relevant IDs chosen by reading documents.json only. Each question is asked as one tenant, the way the API would run it.",
+  "questions": [
+    {"id": "Q01", "tenant": "company_A", "query": "How do I take vacation?", "relevant_ids": ["HR001", "HR002", "HR003"]},
+    {"id": "Q02", "tenant": "company_A", "query": "I forgot my password and can't sign in", "relevant_ids": ["IT001", "IT002"]},
+    {"id": "Q03", "tenant": "company_A", "query": "How do I get reimbursed for a work trip?", "relevant_ids": ["FIN001", "FIN002", "FIN003", "FIN004"]},
+    {"id": "Q04", "tenant": "company_A", "query": "My laptop screen is cracked, what should I do?", "relevant_ids": ["IT004"]},
+    {"id": "Q05", "tenant": "company_A", "query": "Can I work from home?", "relevant_ids": ["HR005", "FIN008"]},
+    {"id": "Q06", "tenant": "company_A", "query": "I'm going to be a dad, how much time off do I get?", "relevant_ids": ["HR006"]},
+    {"id": "Q07", "tenant": "company_A", "query": "What should I do if I get a suspicious email?", "relevant_ids": ["IT009"]},
+    {"id": "Q08", "tenant": "company_A", "query": "When will I get paid back for my expenses?", "relevant_ids": ["FIN004"]},
+    {"id": "Q09", "tenant": "company_A", "query": "What happens if I lose my company phone?", "relevant_ids": ["IT005"]},
+    {"id": "Q10", "tenant": "company_A", "query": "How do I connect to internal systems from home?", "relevant_ids": ["IT003"]},
+    {"id": "Q11", "tenant": "company_A", "query": "What do I do when production goes down?", "relevant_ids": ["TECH005"]},
+    {"id": "Q12", "tenant": "company_A", "query": "I'm not feeling well today, can I stay home?", "relevant_ids": ["HR004"]},
+    {"id": "Q13", "tenant": "company_A", "query": "What should I wear to the office?", "relevant_ids": ["EMP002"]},
+    {"id": "Q14", "tenant": "company_A", "query": "What happens in my first days at the company?", "relevant_ids": ["EMP003"]},
+    {"id": "Q15", "tenant": "company_A", "query": "How many days off do I get per year?", "relevant_ids": ["HR002", "HR003"]},
+    {"id": "Q16", "tenant": "company_A", "query": "How many holidays do I get?", "filters": {"country": "USA"}, "relevant_ids": ["HR003"]},
+    {"id": "Q17", "tenant": "company_B", "query": "How do I take vacation?", "relevant_ids": ["HR007", "HR010"]},
+    {"id": "Q18", "tenant": "company_B", "query": "I can't log in to my account", "relevant_ids": ["IT006"]},
+    {"id": "Q19", "tenant": "company_B", "query": "How do I claim back my taxi fare?", "relevant_ids": ["FIN006"]},
+    {"id": "Q20", "tenant": "company_B", "query": "Where can I report a colleague behaving badly?", "relevant_ids": ["EMP004"]}
+  ]
+}

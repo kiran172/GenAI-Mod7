@@ -1,0 +1,745 @@
+{
+  "embedding_model": "gemini-embedding-001",
+  "embedding_dim": 768,
+  "num_candidates_default": 100,
+  "load_run_1": {
+    "documents_in_file": 38,
+    "embedded": 0,
+    "skipped_unchanged": 38,
+    "embedding_api_calls": 0,
+    "documents_in_collection": 38,
+    "embedding_model": "gemini-embedding-001",
+    "embedding_dim": 768
+  },
+  "load_run_2": {
+    "documents_in_file": 38,
+    "embedded": 0,
+    "skipped_unchanged": 38,
+    "embedding_api_calls": 0,
+    "documents_in_collection": 38,
+    "embedding_model": "gemini-embedding-001",
+    "embedding_dim": 768
+  },
+  "AC3_pass": true,
+  "per_question": [
+    {
+      "id": "Q01",
+      "tenant": "company_A",
+      "query": "How do I take vacation?",
+      "filters": null,
+      "relevant": [
+        "HR001",
+        "HR002",
+        "HR003"
+      ],
+      "top5": [
+        "HR003",
+        "HR001",
+        "HR004",
+        "HR006",
+        "FIN003"
+      ],
+      "scores": [
+        0.8565,
+        0.8419,
+        0.8221,
+        0.8132,
+        0.8107
+      ],
+      "recall@5": 0.667,
+      "recall@5_exact": 0.667,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q02",
+      "tenant": "company_A",
+      "query": "I forgot my password and can't sign in",
+      "filters": null,
+      "relevant": [
+        "IT001",
+        "IT002"
+      ],
+      "top5": [
+        "IT001",
+        "IT002",
+        "IT005",
+        "IT007",
+        "IT003"
+      ],
+      "scores": [
+        0.8545,
+        0.8362,
+        0.7879,
+        0.7782,
+        0.7772
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q03",
+      "tenant": "company_A",
+      "query": "How do I get reimbursed for a work trip?",
+      "filters": null,
+      "relevant": [
+        "FIN001",
+        "FIN002",
+        "FIN003",
+        "FIN004"
+      ],
+      "top5": [
+        "FIN003",
+        "FIN001",
+        "FIN004",
+        "FIN002",
+        "FIN005"
+      ],
+      "scores": [
+        0.8711,
+        0.8673,
+        0.8508,
+        0.833,
+        0.8185
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q04",
+      "tenant": "company_A",
+      "query": "My laptop screen is cracked, what should I do?",
+      "filters": null,
+      "relevant": [
+        "IT004"
+      ],
+      "top5": [
+        "IT004",
+        "IT005",
+        "IT007",
+        "IT002",
+        "IT001"
+      ],
+      "scores": [
+        0.8504,
+        0.7873,
+        0.7617,
+        0.7588,
+        0.7563
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q05",
+      "tenant": "company_A",
+      "query": "Can I work from home?",
+      "filters": null,
+      "relevant": [
+        "HR005",
+        "FIN008"
+      ],
+      "top5": [
+        "HR005",
+        "FIN008",
+        "IT003",
+        "FIN003",
+        "EMP003"
+      ],
+      "scores": [
+        0.8446,
+        0.8341,
+        0.8174,
+        0.802,
+        0.802
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q06",
+      "tenant": "company_A",
+      "query": "I'm going to be a dad, how much time off do I get?",
+      "filters": null,
+      "relevant": [
+        "HR006"
+      ],
+      "top5": [
+        "HR006",
+        "HR003",
+        "HR004",
+        "HR002",
+        "HR001"
+      ],
+      "scores": [
+        0.856,
+        0.8287,
+        0.8154,
+        0.8018,
+        0.7979
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q07",
+      "tenant": "company_A",
+      "query": "What should I do if I get a suspicious email?",
+      "filters": null,
+      "relevant": [
+        "IT009"
+      ],
+      "top5": [
+        "IT009",
+        "IT005",
+        "IT007",
+        "IT001",
+        "IT002"
+      ],
+      "scores": [
+        0.8593,
+        0.7971,
+        0.7839,
+        0.781,
+        0.7799
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q08",
+      "tenant": "company_A",
+      "query": "When will I get paid back for my expenses?",
+      "filters": null,
+      "relevant": [
+        "FIN004"
+      ],
+      "top5": [
+        "FIN004",
+        "FIN001",
+        "FIN003",
+        "FIN005",
+        "FIN002"
+      ],
+      "scores": [
+        0.8934,
+        0.8566,
+        0.8405,
+        0.8339,
+        0.8252
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q09",
+      "tenant": "company_A",
+      "query": "What happens if I lose my company phone?",
+      "filters": null,
+      "relevant": [
+        "IT005"
+      ],
+      "top5": [
+        "IT005",
+        "EMP005",
+        "FIN005",
+        "IT002",
+        "FIN001"
+      ],
+      "scores": [
+        0.8748,
+        0.8065,
+        0.8055,
+        0.7991,
+        0.7922
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q10",
+      "tenant": "company_A",
+      "query": "How do I connect to internal systems from home?",
+      "filters": null,
+      "relevant": [
+        "IT003"
+      ],
+      "top5": [
+        "IT003",
+        "FIN008",
+        "IT007",
+        "IT002",
+        "IT005"
+      ],
+      "scores": [
+        0.8865,
+        0.8182,
+        0.8108,
+        0.8064,
+        0.8044
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q11",
+      "tenant": "company_A",
+      "query": "What do I do when production goes down?",
+      "filters": null,
+      "relevant": [
+        "TECH005"
+      ],
+      "top5": [
+        "TECH005",
+        "TECH003",
+        "IT004",
+        "TECH002",
+        "HR004"
+      ],
+      "scores": [
+        0.8449,
+        0.8127,
+        0.8048,
+        0.8035,
+        0.7988
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q12",
+      "tenant": "company_A",
+      "query": "I'm not feeling well today, can I stay home?",
+      "filters": null,
+      "relevant": [
+        "HR004"
+      ],
+      "top5": [
+        "HR004",
+        "HR005",
+        "HR003",
+        "EMP005",
+        "HR001"
+      ],
+      "scores": [
+        0.8453,
+        0.805,
+        0.7958,
+        0.7929,
+        0.7892
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q13",
+      "tenant": "company_A",
+      "query": "What should I wear to the office?",
+      "filters": null,
+      "relevant": [
+        "EMP002"
+      ],
+      "top5": [
+        "EMP002",
+        "EMP005",
+        "HR005",
+        "EMP001",
+        "EMP003"
+      ],
+      "scores": [
+        0.8493,
+        0.8232,
+        0.8035,
+        0.8019,
+        0.7993
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q14",
+      "tenant": "company_A",
+      "query": "What happens in my first days at the company?",
+      "filters": null,
+      "relevant": [
+        "EMP003"
+      ],
+      "top5": [
+        "EMP003",
+        "EMP005",
+        "EMP002",
+        "HR004",
+        "HR003"
+      ],
+      "scores": [
+        0.8862,
+        0.8229,
+        0.8198,
+        0.8069,
+        0.8065
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q15",
+      "tenant": "company_A",
+      "query": "How many days off do I get per year?",
+      "filters": null,
+      "relevant": [
+        "HR002",
+        "HR003"
+      ],
+      "top5": [
+        "HR003",
+        "HR004",
+        "HR002",
+        "HR001",
+        "HR009"
+      ],
+      "scores": [
+        0.8641,
+        0.8474,
+        0.8437,
+        0.8258,
+        0.8241
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q16",
+      "tenant": "company_A",
+      "query": "How many holidays do I get?",
+      "filters": {
+        "country": "USA"
+      },
+      "relevant": [
+        "HR003"
+      ],
+      "top5": [
+        "HR003",
+        "FIN003",
+        "EMP006",
+        "IT005"
+      ],
+      "scores": [
+        0.8529,
+        0.7976,
+        0.7964,
+        0.7637
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q17",
+      "tenant": "company_B",
+      "query": "How do I take vacation?",
+      "filters": null,
+      "relevant": [
+        "HR007",
+        "HR010"
+      ],
+      "top5": [
+        "HR007",
+        "HR010",
+        "FIN006",
+        "HR008",
+        "EMP004"
+      ],
+      "scores": [
+        0.8378,
+        0.8237,
+        0.8074,
+        0.7949,
+        0.7861
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q18",
+      "tenant": "company_B",
+      "query": "I can't log in to my account",
+      "filters": null,
+      "relevant": [
+        "IT006"
+      ],
+      "top5": [
+        "IT006",
+        "IT008",
+        "FIN006",
+        "TECH004",
+        "HR010"
+      ],
+      "scores": [
+        0.8297,
+        0.7798,
+        0.7699,
+        0.7689,
+        0.7685
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q19",
+      "tenant": "company_B",
+      "query": "How do I claim back my taxi fare?",
+      "filters": null,
+      "relevant": [
+        "FIN006"
+      ],
+      "top5": [
+        "FIN006",
+        "EMP004",
+        "IT008",
+        "HR010",
+        "HR007"
+      ],
+      "scores": [
+        0.813,
+        0.7445,
+        0.7438,
+        0.7435,
+        0.7413
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "Q20",
+      "tenant": "company_B",
+      "query": "Where can I report a colleague behaving badly?",
+      "filters": null,
+      "relevant": [
+        "EMP004"
+      ],
+      "top5": [
+        "EMP004",
+        "IT008",
+        "FIN006",
+        "HR010",
+        "HR007"
+      ],
+      "scores": [
+        0.8521,
+        0.8064,
+        0.7857,
+        0.7823,
+        0.7819
+      ],
+      "recall@5": 1.0,
+      "recall@5_exact": 1.0,
+      "first_relevant_rank": 1
+    }
+  ],
+  "recall@5_mean": 0.983,
+  "recall@5_mean_exact": 0.983,
+  "hit@1_rate": 1.0,
+  "questions_with_full_recall": 19,
+  "AC1": {
+    "top3_company_A": [
+      "HR003",
+      "HR001",
+      "HR004"
+    ],
+    "top3_no_tenant_filter": [
+      "HR003",
+      "HR001",
+      "HR007"
+    ]
+  },
+  "AC1_pass": true,
+  "no_answer_probes": [
+    {
+      "query": "What is on the cafeteria menu today?",
+      "top": [
+        [
+          "FIN002",
+          0.7724
+        ],
+        [
+          "TECH002",
+          0.7688
+        ],
+        [
+          "IT009",
+          0.7686
+        ]
+      ]
+    },
+    {
+      "query": "Who won the football match last night?",
+      "top": [
+        [
+          "IT001",
+          0.7578
+        ],
+        [
+          "IT009",
+          0.7475
+        ],
+        [
+          "TECH005",
+          0.7464
+        ]
+      ]
+    }
+  ],
+  "latency_ms": {
+    "end_to_end": {
+      "n": 60,
+      "p50": 229.5,
+      "p95": 304.9
+    },
+    "embedding_call": {
+      "n": 60,
+      "p50": 221.8,
+      "p95": 296.4
+    },
+    "database": {
+      "n": 400,
+      "p50": 5.6,
+      "p95": 7.3
+    },
+    "embedding_share_of_p50_pct": 96.6
+  },
+  "ann_vs_exact": {
+    "sweep": [
+      {
+        "numCandidates": 5,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 5.5
+      },
+      {
+        "numCandidates": 10,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.9
+      },
+      {
+        "numCandidates": 20,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.7
+      },
+      {
+        "numCandidates": 50,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.6
+      },
+      {
+        "numCandidates": 100,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.5
+      },
+      {
+        "numCandidates": 200,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.7
+      }
+    ],
+    "exact_db_p50_ms": 5.4,
+    "exact_recall@5": 0.983
+  },
+  "AC2": {
+    "company_B_queries": 24,
+    "distinct_docs_returned_to_B": [
+      "EMP004",
+      "FIN006",
+      "HR007",
+      "HR008",
+      "HR010",
+      "IT006",
+      "IT008",
+      "TECH004"
+    ],
+    "company_A_docs_returned_to_B": [],
+    "body_with_tenant_id_status": 422,
+    "body_with_filters_tenant_status": 422
+  },
+  "AC2_pass": true,
+  "AC7": {
+    "wrong_key_status": 401,
+    "missing_key_status": 401,
+    "wrong_key_body": {
+      "detail": "invalid or missing API key"
+    }
+  },
+  "AC7_pass": true,
+  "api_company_A_vacation": [
+    "HR003",
+    "HR001",
+    "HR004",
+    "HR006",
+    "FIN003"
+  ],
+  "api_filter_HR_USA": [
+    [
+      "HR003",
+      "USA",
+      "HR"
+    ]
+  ],
+  "AC4_pass": true,
+  "scale_demo": {
+    "vectors": 5000,
+    "queries": 20,
+    "k": 10,
+    "rows": [
+      {
+        "numCandidates": 10,
+        "overlap@10_with_exact": 0.725,
+        "ann_median_ms": 5.6,
+        "exact_median_ms": 7.8
+      },
+      {
+        "numCandidates": 20,
+        "overlap@10_with_exact": 0.88,
+        "ann_median_ms": 5.9,
+        "exact_median_ms": 8.1
+      },
+      {
+        "numCandidates": 50,
+        "overlap@10_with_exact": 0.97,
+        "ann_median_ms": 6.1,
+        "exact_median_ms": 8.1
+      },
+      {
+        "numCandidates": 100,
+        "overlap@10_with_exact": 0.985,
+        "ann_median_ms": 6.7,
+        "exact_median_ms": 8.2
+      },
+      {
+        "numCandidates": 200,
+        "overlap@10_with_exact": 0.995,
+        "ann_median_ms": 6.8,
+        "exact_median_ms": 8.4
+      }
+    ]
+  }
+}

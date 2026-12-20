@@ -1,0 +1,72 @@
+{
+  "embedding_model": "gemini-embedding-001",
+  "embedding_dim": 768,
+  "recall@5_mean": 0.983,
+  "recall@5_mean_exact": 0.983,
+  "hit@1_rate": 1.0,
+  "latency_ms": {
+    "end_to_end": {
+      "n": 60,
+      "p50": 229.5,
+      "p95": 304.9
+    },
+    "embedding_call": {
+      "n": 60,
+      "p50": 221.8,
+      "p95": 296.4
+    },
+    "database": {
+      "n": 400,
+      "p50": 5.6,
+      "p95": 7.3
+    },
+    "embedding_share_of_p50_pct": 96.6
+  },
+  "AC1_pass": true,
+  "AC2_pass": true,
+  "AC3_pass": true,
+  "AC4_pass": true,
+  "AC7_pass": true,
+  "ann_vs_exact": {
+    "sweep": [
+      {
+        "numCandidates": 5,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 5.5
+      },
+      {
+        "numCandidates": 10,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.9
+      },
+      {
+        "numCandidates": 20,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.7
+      },
+      {
+        "numCandidates": 50,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.6
+      },
+      {
+        "numCandidates": 100,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.5
+      },
+      {
+        "numCandidates": 200,
+        "overlap@5_with_exact": 1.0,
+        "recall@5": 0.983,
+        "db_p50_ms": 4.7
+      }
+    ],
+    "exact_db_p50_ms": 5.4,
+    "exact_recall@5": 0.983
+  }
+}

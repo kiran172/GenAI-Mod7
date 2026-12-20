@@ -1,0 +1,7 @@
+google-genai>=1.0
+pymongo>=4.7
+fastapi>=0.110
+httpx
+uvicorn
+python-dotenv
+numpy
